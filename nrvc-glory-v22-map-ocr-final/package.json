@@ -1,0 +1,9 @@
+{
+  "name": "nrvc-glory-v22-map-ocr",
+  "version": "22.0.0",
+  "private": true,
+  "dependencies": {
+    "tesseract.js": "5.1.1",
+    "sharp": "0.33.5"
+  }
+}

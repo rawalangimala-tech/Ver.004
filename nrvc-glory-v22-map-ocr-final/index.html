@@ -1,0 +1,14 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NRVC Glory — Input Result V21</title><link rel="stylesheet" href="styles.css"></head><body>
+<div class="app"><header class="topbar"><div class="brand"><img src="assets/glory-nrvc-transparent.png"></div><div><div class="eyebrow">NRVC • GLORY</div><div class="sub">BUILT ON LOYALTY, DRIVEN BY <b>GLORY</b></div></div></header>
+<main><section class="panel controls"><div class="head"><span>01</span><h1>INPUT RESULT</h1></div>
+<label>Foto Pelari<input id="photo" type="file" accept="image/*"></label>
+<label>Judul Event<input id="event" type="text" placeholder="Contoh: CITY RUN 10K 2026"></label>
+<div class="toggle-row"><div><b>Waktu Pelaksanaan</b><small>Realtime — tanggal hari ini saat aktif</small></div><label class="switch"><input id="date-toggle" type="checkbox"><i></i></label></div>
+<label>Screenshot Hasil Lari <em>OCR • COROS / STRAVA / GARMIN</em><input id="race" type="file" accept="image/*"></label>
+<div id="status">Belum ada screenshot hasil lari.</div>
+<div class="ocr-grid"><div><small>DISTANCE</small><b id="od">—</b></div><div><small>WAKTU AKTIVITAS</small><b id="ot">—</b></div><div><small>AVG PACE</small><b id="op">—</b></div><div><small>HR</small><b id="oh">—</b></div><pre id="raw">—</pre></div>
+<div class="adjust"><b>ATUR FOTO</b><label>Zoom <output id="zv">100%</output><input id="z" type="range" min="1" max="2.2" step=".01" value="1"></label><label>Geser Horizontal <output id="xv">0%</output><input id="x" type="range" min="-500" max="500" value="0"></label><label>Geser Vertikal <output id="yv">0%</output><input id="y" type="range" min="-500" max="500" value="0"></label></div>
+<button id="gen">GENERATE TWIBBON</button><button id="dl" disabled>DOWNLOAD PNG 1080 × 1920</button><div id="err"></div>
+</section><section class="panel preview"><div class="title">02 • LIVE PREVIEW</div><div class="canvasbox"><canvas id="c" width="1080" height="1920"></canvas></div></section></main></div>
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script><script src="app.js"></script></body></html>
